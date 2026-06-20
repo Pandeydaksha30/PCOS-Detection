@@ -1,2 +1,3 @@
-# PCOS-Detection
+# PCOS-Detection: Explainable AI for PCOS Diagnosis using Metaheuristic Optimization
 Explainable AI framework for PCOS diagnosis using Decision Tree and Random Forest models optimized with Grey Wolf Optimization (GWO), Ant Colony Optimization (ACO), and Particle Swarm Optimization (PSO), with SHAP and LIME-based model interpretation.
+This repository contains the implementation of an explainable machine learning framework for Polycystic Ovary Syndrome (PCOS) diagnosis. The project evaluates Decision Tree and Random Forest classifiers optimized using Grey Wolf Optimization (GWO), Ant Colony Optimization (ACO), and Particle Swarm Optimization (PSO), with SHAP and LIME for model interpretability.
